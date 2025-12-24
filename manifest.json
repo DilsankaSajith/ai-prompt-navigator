@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "AI Prompt Navigator",
+  "version": "1.0",
+  "permissions": ["storage", "tabs"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*",
+        "https://*.deepseek.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": "background.js"
+}
